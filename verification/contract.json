@@ -1,0 +1,8 @@
+{
+  "scope": "POSIX 词法路径规范化、拼接和相对路径计算，不访问文件系统。",
+  "domain": "0..9 个普通层级后追加 0..9 个父目录，检验绝对路径不能越根及幂等性。",
+  "mutant": [
+    "            if parts.len > 0 && parts[parts.len - 1] != \"..\" { parts.resize(parts.len - 1); continue; }",
+    "            if parts.len > 1 && parts[parts.len - 1] != \"..\" { parts.resize(parts.len - 1); continue; }"
+  ]
+}
