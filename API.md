@@ -3,9 +3,15 @@
 建议导入名为 `fs_path`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-join(base, part)
+is_absolute(path)
 normalize(path)
+combine(base, part)
 relative(base, path)
+basename(path)
+dirname(path)
+extension(path)
+stem(path)
+with_extension(path, ext)
 ```
 
 | 契约 | 含义 |
