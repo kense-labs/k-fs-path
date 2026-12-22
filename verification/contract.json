@@ -2,7 +2,14 @@
   "scope": "POSIX 词法路径规范化、拼接和相对路径计算，不访问文件系统。",
   "domain": "0..9 个普通层级后追加 0..9 个父目录，检验绝对路径不能越根及幂等性。",
   "mutant": [
-    "            if parts.len > 0 && parts[parts.len - 1] != \"..\" { parts.resize(parts.len - 1); continue; }",
-    "            if parts.len > 1 && parts[parts.len - 1] != \"..\" { parts.resize(parts.len - 1); continue; }"
-  ]
+    "if out.len > 1 {\n                    var k = out.len - 1;",
+    "if out.len > 2 {\n                    var k = out.len - 1;"
+  ],
+  "verifiedBounds": {
+    "full": 102,
+    "prefix": 101,
+    "previousFull": 100,
+    "previousSource": "39f95d6ca267a84aa296752a0b34954234d7349e",
+    "preservedRowsSha256": "084b6c5b886b47372902448c658f982de973dac8d22c76136f858e6113ea09ad"
+  }
 }
